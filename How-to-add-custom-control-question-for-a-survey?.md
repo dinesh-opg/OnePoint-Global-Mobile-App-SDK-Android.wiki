@@ -39,7 +39,7 @@ Ex:
 
 Add a new template in Question.xsl as below
 
-You can find Question.xsl in path of the integrated_opgsdk as mentioned in [https://github.com/dinesh-opg/OnePoint-Global-Mobile-App-SDK-Android/wiki/How-to-add-custom-control-question-for-a-survey%3F#step2](Step)
+You can find Question.xsl in path of the integrated_opgsdk as mentioned in [https://github.com/dinesh-opg/OnePoint-Global-Mobile-App-SDK-Android/wiki/How-to-add-custom-control-question-for-a-survey%3F#step2](Step2)
 **.\assets\xml\templates/Question.xsl"**
 
 Eg:
@@ -56,7 +56,8 @@ Add call-template name and add SignatureControl template in Question.xsl
 
 ### **Step6:** Edit config.xml
 
-You can find config.xml in path of the integrated_opgsdk as mentioned in **[https://github.com/dinesh-opg/OnePoint-Global-Mobile-App-SDK-Android/wiki/How-to-add-custom-control-question-for-a-survey%3F/_edit#step2](Step2)(point3)** **"..\res\xml\config.xml"**
+You can find config.xml in path of the integrated_opgsdk as mentioned in [https://github.com/dinesh-opg/OnePoint-Global-Mobile-App-SDK-Android/wiki/How-to-add-custom-control-question-for-a-survey%3F#step2](Step2)
+ **"..\res\xml\config.xml"**
 
 Eg:
 C:\Users\UserName\\.gradle\caches\transforms-1\files1.1\opgsdk.aar\066803d260bac3300ed0d653085be91a\res\xml\config.xml
@@ -82,7 +83,7 @@ Refer this plugin.
 
 ### **Step8:** Edit opgwidgets.js
 
-You can find opgwidgets.js in path of the integrated_opgsdk as mentioned in **[https://github.com/dinesh-opg/OnePoint-Global-Mobile-App-SDK-Android/wiki/How-to-add-custom-control-question-for-a-survey%3F/_edit#step2](Step2)(point3)** 
+You can find opgwidgets.js in path of the integrated_opgsdk as mentioned in [https://github.com/dinesh-opg/OnePoint-Global-Mobile-App-SDK-Android/wiki/How-to-add-custom-control-question-for-a-survey%3F#step2](Step2)
  **"..\assets\Script\opgWidgets.js"**
 
 Eg:
@@ -96,7 +97,7 @@ In this js function you can have a callback to your custom plugin.
 
 ### **Step9:** Edit opgwidgets.css (Optional)
 
-You can find opgwidgets in path of the integrated_opgsdk as mentioned in **[https://github.com/dinesh-opg/OnePoint-Global-Mobile-App-SDK-Android/wiki/How-to-add-custom-control-question-for-a-survey%3F/_edit#step2](Step2)(point3)** 
+You can find opgwidgets in path of the integrated_opgsdk as mentioned in [https://github.com/dinesh-opg/OnePoint-Global-Mobile-App-SDK-Android/wiki/How-to-add-custom-control-question-for-a-survey%3F#step2](Step2)
  **"..\assets\themes\opgwidgets.css"**
 
 Eg:
