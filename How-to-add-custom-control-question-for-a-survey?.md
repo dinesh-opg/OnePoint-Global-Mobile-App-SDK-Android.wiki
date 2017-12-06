@@ -7,7 +7,7 @@ First integrate the OPGSDK with your project as mentioned in the url
 ### **Step2:**
 Steps to get the integratedopgsdk resources(res) & assets path.
 
-1.Goto the External Libraries Section of your project in studio and check for the opgsdk library as shown in the below image.
+1.Goto the External Libraries Section of your project in android studio and check for the opgsdk library as shown in the below image.
  ![Image1](https://github.com/dinesh-opg/OnePoint-Global-Mobile-App-SDK-Android/blob/master/documentation/screen_1.png)
 
 2.Check for the res folder in the opgsdk and right click on the res folder you will get a menu.As shown in the below image.
