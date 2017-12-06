@@ -39,7 +39,7 @@ Ex:
 
 Add a new template in Question.xsl as below
 
-You can find Question.xsl in path of the integrated_opgsdk as mentioned in Step2
+You can find Question.xsl in path of the integrated_opgsdk as mentioned in [https://github.com/dinesh-opg/OnePoint-Global-Mobile-App-SDK-Android/wiki/How-to-add-custom-control-question-for-a-survey%3F#step2](Step2)
 **.\assets\xml\templates/Question.xsl"**
 
 Eg:
