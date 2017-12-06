@@ -52,7 +52,7 @@ C:\Users\UserName\\.gradle\caches\transforms-1\files1.1\opgsdk.aar\066803d260bac
 Type name should be same as the script name. In this case it is **'signature'**  type.
 Add call-template name and add SignatureControl template in Question.xsl
 
-[Code Reference](https://github.com/OnePointGlobal/OPGFeedbackSDK/blob/master/OPGFeedbackSDK/Assets/OPGResourceBundle.bundle/Question.xsl#L1165-L1232)
+[Code Reference](https://github.com/OnePointGlobal/OnePoint-Global-Mobile-App-SDK-Android/blob/master/Documentation/files/Question.xsl#L1165-L1232)
 
 ### **Step6:** Edit config.xml
 
